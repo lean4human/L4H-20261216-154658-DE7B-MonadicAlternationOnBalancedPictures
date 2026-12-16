@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "第零层没有集合量词，只留下封闭一阶矩阵。",
+      "clause": "levels",
+      "conclusion": "要求相邻两层间总有一个严格的表达力差距。",
+      "definitions": "布尔标记决定当前集合量词块的存在或全称方向。",
+      "dependencies": "前缀递归每次减少一层并扩展集合环境。",
+      "hypotheses": "量词块长度可以取零，因而覆盖较少交替的句子。",
+      "nonvacuity": "非空网格允许对格点作存在量化和相等测试。",
+      "quantifiers": "全称遍历自然数层级，先定上层句子再考虑下层。",
+      "scope_and_credit": "对应原问题中的单元二阶层次，保留全部层数。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两个句子同时为假不能用作分离见证。",
+      "clause": "strict",
+      "conclusion": "找到反例恰好排除全类上的语义等价。",
+      "definitions": "分离使用两个句子真值等价的否定来定义。",
+      "dependencies": "两次求值使用相同图样和空的自由变量环境。",
+      "hypotheses": "允许反例的尺寸和着色依赖下层候选句子。",
+      "nonvacuity": "一阶封闭公式及其否定给出不同真值的例子。",
+      "quantifiers": "同一个上层句子必须击败同字母表上全部下层句子。",
+      "scope_and_credit": "严格性与一般矩形上的已知分离需要区分。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一行一列时两种后继关系均没有自环。",
+      "clause": "pictures",
+      "conclusion": "反例是一张有颜色的有限矩形且方向固定。",
+      "definitions": "格点由有限行列指标组成，着色函数给出字母。",
+      "dependencies": "字母判断及格点所属集合直接由解释器求值。",
+      "hypotheses": "两个有向后继关系分别固定另一坐标并增加一。",
+      "nonvacuity": "正字母数保证每个尺寸至少有一个常值图样。",
+      "quantifiers": "每层都选正字母数，再在正高和正宽上选图样。",
+      "scope_and_credit": "采用原讨论中的二维图样模型并允许有限字母表。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "系数及次数都取一时两个不等式强制正方形。",
+      "clause": "balance",
+      "conclusion": "所有分离反例都被约束在相应平衡图样类。",
+      "definitions": "宽受高度幂限制，高也受相同次数的宽度幂限制。",
+      "dependencies": "形状谓词参与反例存在式而非外加的无关定义。",
+      "hypotheses": "两个方向必须同时满足同一对正整数参数。",
+      "nonvacuity": "任一正方形都满足任意允许的双向多项式界。",
+      "quantifiers": "正整数系数与次数在选择分离公式以前固定。",
+      "scope_and_credit": "原题未指定常数，此处对全部固定正整数参数提问。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "系数一给正方形，较大系数仍接受全部正方形。",
+      "clause": "linear",
+      "conclusion": "全称多项式结论直接给出每个固定线性界。",
+      "definitions": "固定一次幂后两条幂界化为双向的线性界。",
+      "dependencies": "用正整数幂的单调性可将正方形见证传到各界。",
+      "hypotheses": "两边长度都是正整数，系数至少是一。",
+      "nonvacuity": "例如一行两列在系数二的一次幂界内。",
+      "quantifiers": "次数在全称范围内包含一，系数仍可任意选取。",
+      "scope_and_credit": "这覆盖原文并列的线性提问，允许归入同一题目。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b80f2cdb1e03d240e414342a05593fe25f3048286cb5f466357873623319ba17",
+  "repository": "lean4human/L4H-20261216-154658-DE7B-MonadicAlternationOnBalancedPictures",
+  "reviewer_operation": "site-review-AY4SKe5Osl1anmPi-F_LMVjS9inaXTlHjq4vT6Jo8Gk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "固定正系数和正整数次数，分别限制宽高两个方向。每层选字母表和高层句子，逐个低层句子给出正尺寸反例。一阶矩阵可在任意交替集合前缀内求值。正方形是最紧的参数，所有较宽条件仍包含它。",
+  "source_digest": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda",
+  "target_id": "proposition"
+}
