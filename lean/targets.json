@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-154658-DE7B-MonadicAlternationOnBalancedPictures",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "35dfce2698d3ec9262365572a7787bee42b064474fe63b30bfeb970ecbbe3c1d",
+      "source": {
+        "revision": "f337e9f415ac562a4e5a22590b1c9aa96429704e",
+        "path": "README.md",
+        "sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda",
+        "authors": [
+          "Etienne Grandjean"
+        ],
+        "locator": "Open Problem Garden, node 37448, Question, polynomial bounds",
+        "prior_credit": "The Garden attributes this question to Grandjean. Its discussion singles out squares. Matz, Schweikardt and Thomas separate levels on unrestricted grids."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed pair of positive integers $c,d$, is the MSO-alternation hierarchy strict on pictures with $w\\le c h^d$ and $h\\le c w^d$?",
+          "title": "Monadic alternation on balanced pictures",
+          "value": "Do all the separations survive simultaneous bounds on the two dimensions?"
+        },
+        "zh": {
+          "statement": "对任意固定正整数 $c,d$，在宽高满足 $w\\le c h^d$ 且 $h\\le c w^d$ 的图样上，单元二阶量词交替层次是否严格？",
+          "title": "长宽受限图样上的单元二阶量词交替",
+          "value": "同时约束两个方向的长度后，能否逐层分离？"
+        }
+      }
+    }
+  }
 }
