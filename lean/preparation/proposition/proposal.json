@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "MSO-alternation hierarchy",
+      "id": "levels",
+      "lean_fragment": "Sentence37448 a true (k+1) 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "strict",
+      "id": "strict",
+      "lean_fragment": "¬ (holds37448 P p Fin.elim0 ↔ holds37448 P q Fin.elim0)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "pictures",
+      "id": "pictures",
+      "lean_fragment": "Image37448 h w a",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "polynomially",
+      "id": "balance",
+      "lean_fragment": "w ≤ c * h ^ d ∧ h ≤ c * w ^ d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "linearly",
+      "id": "linear",
+      "lean_fragment": "1 ≤ d",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-f337e9f415ac562a4e5a22590b1c9aa96429704e",
+  "reading": {
+    "en": {
+      "contribution": "Do all the separations survive simultaneous bounds on the two dimensions?",
+      "credit": "The Garden attributes this question to Grandjean. Its discussion singles out squares. Matz, Schweikardt and Thomas separate levels on unrestricted grids.",
+      "motivation": "The familiar tower witnesses have extremely unequal sides. A lower bound on all rectangles need not persist on a subclass.",
+      "statement": "For every fixed pair of positive integers $c,d$, is the MSO-alternation hierarchy strict on pictures with $w\\le c h^d$ and $h\\le c w^d$?",
+      "title": "Monadic alternation on balanced pictures"
+    },
+    "zh": {
+      "contribution": "同时约束两个方向的长度后，能否逐层分离？",
+      "credit": "题库将此问归于 Grandjean，并特别讨论方形。Matz、Schweikardt 和 Thomas 已在长宽不限的网格上证明分离。",
+      "motivation": "已有的指数塔见证两边相差很大。限制图样范围后，原来的不可定义性需要重新证明。",
+      "statement": "对任意固定正整数 $c,d$，在宽高满足 $w\\le c h^d$ 且 $h\\le c w^d$ 的图样上，单元二阶量词交替层次是否严格？",
+      "title": "长宽受限图样上的单元二阶量词交替"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-154658-DE7B-MonadicAlternationOnBalancedPictures",
+  "review_scope": {
+    "boundary_cases": "Level zero is first-order. Taking d=1 gives all linear bounds and c=d=1 gives exactly squares. Empty pictures are excluded.",
+    "correspondence": {
+      "conclusion": "For each choice of constants and each adjacent pair of levels, one upper sentence differs from every lower sentence on some allowed picture.",
+      "correspondence": "At any level, a square separating each pair also separates them in every allowed class. Conversely the universal assertion includes c=d=1. This proves equivalence to strictness on squares without assuming the open separation itself. Zero-length blocks give inclusion of the lower class.",
+      "definitions": "A cell is a pair of finite indices. Two directed unit steps give the signature, together with letter predicates and equality. The first-order matrix uses negation, conjunction and existential cell binding. These give disjunction and universal binding by duality. Each outer block binds a finite tuple of unary predicates. Its Boolean index records the quantifier and flips after each block. Empty blocks allow padding. No free variables remain.",
+      "hypotheses": "Use positive height $h$ and width $w$, directed horizontal and vertical successors, and a nonempty finite alphabet. At each level $k\\ge 0$ seek a sentence in $\\Sigma_{k+1}$ with no equivalent in $\\Sigma_k$ on this class. The alphabet may depend on the level.",
+      "reviewer": "site-review-AY4SKe5Osl1anmPi-F_LMVjS9inaXTlHjq4vT6Jo8Gk",
+      "scope": "The source does not specify the order of the bounds. This uses the uniform reading over fixed bounds including squares, consistent with the square example. Taking a union over constants before defining equivalence would include every rectangle. The target makes no claim about recovering square separation from one looser class.",
+      "source_statement": "For every fixed pair of positive integers $c,d$, is the MSO-alternation hierarchy strict on pictures with $w\\le c h^d$ and $h\\le c w^d$?"
+    },
+    "dependencies": "Mathlib finite indices, indexed inductive syntax and structural recursion. Predicate assignments range over all subsets.",
+    "domains": "Use positive height $h$ and width $w$, directed horizontal and vertical successors, and a nonempty finite alphabet. At each level $k\\ge 0$ seek a sentence in $\\Sigma_{k+1}$ with no equivalent in $\\Sigma_k$ on this class. The alphabet may depend on the level.",
+    "nonvacuity": "A constant picture on any positive square meets every bound. A sentence testing a letter at some cell and its negation distinguish nonempty binary pictures.",
+    "preparer": "site-publication-f337e9f415ac562a4e5a22590b1c9aa96429704e",
+    "reviewer": "site-review-AY4SKe5Osl1anmPi-F_LMVjS9inaXTlHjq4vT6Jo8Gk",
+    "source_sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda",
+    "target_digest": "35dfce2698d3ec9262365572a7787bee42b064474fe63b30bfeb970ecbbe3c1d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Etienne Grandjean"
+    ],
+    "locator": "Open Problem Garden, node 37448, Question, polynomial bounds",
+    "path": "README.md",
+    "prior_credit": "The Garden attributes this question to Grandjean. Its discussion singles out squares. Matz, Schweikardt and Thomas separate levels on unrestricted grids.",
+    "revision": "f337e9f415ac562a4e5a22590b1c9aa96429704e",
+    "sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda"
+  },
+  "source_digest": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda",
+  "sources": {
+    "README.md": {
+      "sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fin.Basic\nimport Mathlib.Data.List.Basic\n\nabbrev Cell37448 (h w : ℕ) := Fin h × Fin w\nabbrev Image37448 (h w a : ℕ) := Cell37448 h w → Fin a\nabbrev Shape37448 := ℕ → ℕ → Prop\n\n-- The two indices count the available set variables and cell variables.\ninductive Matrix37448 (a sets : ℕ) : ℕ → Type\n  | same {r} (i j : Fin r) : Matrix37448 a sets r\n  | right {r} (i j : Fin r) : Matrix37448 a sets r\n  | down {r} (i j : Fin r) : Matrix37448 a sets r\n  | ink {r} (i : Fin r) (letter : Fin a) : Matrix37448 a sets r\n  | marked {r} (i : Fin r) (predicate : Fin sets) : Matrix37448 a sets r\n  | neg {r} (p : Matrix37448 a sets r) : Matrix37448 a sets r\n  | conj {r} (p q : Matrix37448 a sets r) : Matrix37448 a sets r\n  | someCell {r} (p : Matrix37448 a sets (r+1)) : Matrix37448 a sets r\n\ndef interpret37448 {h w a sets : ℕ} (P : Image37448 h w a) (U : Fin sets → Set (Cell37448 h w)) :\n    {r : ℕ} → Matrix37448 a sets r → (Fin r → Cell37448 h w) → Prop\n  | _, .same i j, e => e i = e j\n  | _, .right i j, e => (e i).1 = (e j).1 ∧ (e i).2.val + 1 = (e j).2.val\n  | _, .down i j, e => (e i).2 = (e j).2 ∧ (e i).1.val + 1 = (e j).1.val\n  | _, .ink i c, e => P (e i) = c\n  | _, .marked i s, e => e i ∈ U s\n  | _, .neg p, e => ¬ interpret37448 P U p e\n  | _, .conj p q, e => interpret37448 P U p e ∧ interpret37448 P U q e\n  | _, .someCell p, e => ∃ x, interpret37448 P U p (Fin.cases x e)\n\n-- A prefix is a sequence of alternating monadic blocks. Block lengths can be zero.\ninductive Sentence37448 (a : ℕ) : Bool → ℕ → ℕ → Type\n  | body {b s} (p : Matrix37448 a s 0) : Sentence37448 a b 0 s\n  | block {b k s} (n : ℕ) (p : Sentence37448 a (!b) k (n+s)) : Sentence37448 a b (k+1) s\n\ndef holds37448 {h w a : ℕ} (P : Image37448 h w a) :\n    {b : Bool} → {k s : ℕ} → Sentence37448 a b k s → (Fin s → Set (Cell37448 h w)) → Prop\n  | _, _, _, .body p, U => interpret37448 P U p Fin.elim0\n  | b, _, _, .block n p, U =>\n      let test := fun V : Fin n → Set (Cell37448 h w) => holds37448 P p (Fin.addCases V U)\n      if b then ∃ V, test V else ∀ V, test V\n\ndef separates37448 (D : Shape37448) (k : ℕ) : Prop :=\n  ∃ a : ℕ, 0 < a ∧ ∃ p : Sentence37448 a true (k+1) 0, ∀ q : Sentence37448 a true k 0,\n    ∃ h w : ℕ, 0 < h ∧ 0 < w ∧ D h w ∧\n      ∃ P : Image37448 h w a, ¬ (holds37448 P p Fin.elim0 ↔ holds37448 P q Fin.elim0)\n\ndef bounded37448 (c d : ℕ) : Shape37448 := fun h w => w ≤ c * h ^ d ∧ h ≤ c * w ^ d\n\ndef wishpool_target_prop : Prop :=\n  ∀ c d : ℕ, 1 ≤ c → 1 ≤ d → ∀ k : ℕ, separates37448 (bounded37448 c d) k",
+    "state": "preparing",
+    "target_digest": "35dfce2698d3ec9262365572a7787bee42b064474fe63b30bfeb970ecbbe3c1d"
+  },
+  "target_id": "proposition"
+}
