@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "35dfce2698d3ec9262365572a7787bee42b064474fe63b30bfeb970ecbbe3c1d",
-      "source": {
-        "revision": "f337e9f415ac562a4e5a22590b1c9aa96429704e",
-        "path": "README.md",
-        "sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda",
-        "authors": [
-          "Etienne Grandjean"
-        ],
-        "locator": "Open Problem Garden, node 37448, Question, polynomial bounds",
-        "prior_credit": "The Garden attributes this question to Grandjean. Its discussion singles out squares. Matz, Schweikardt and Thomas separate levels on unrestricted grids."
-      },
       "reading": {
         "en": {
           "statement": "For every fixed pair of positive integers $c,d$, is the MSO-alternation hierarchy strict on pictures with $w\\le c h^d$ and $h\\le c w^d$?",
@@ -35,7 +23,43 @@
           "title": "长宽受限图样上的单元二阶量词交替",
           "value": "同时约束两个方向的长度后，能否逐层分离？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Level zero is first-order. Taking d=1 gives all linear bounds and c=d=1 gives exactly squares. Empty pictures are excluded.",
+        "correspondence": {
+          "conclusion": "For each choice of constants and each adjacent pair of levels, one upper sentence differs from every lower sentence on some allowed picture.",
+          "correspondence": "At any level, a square separating each pair also separates them in every allowed class. Conversely the universal assertion includes c=d=1. This proves equivalence to strictness on squares without assuming the open separation itself. Zero-length blocks give inclusion of the lower class.",
+          "definitions": "A cell is a pair of finite indices. Two directed unit steps give the signature, together with letter predicates and equality. The first-order matrix uses negation, conjunction and existential cell binding. These give disjunction and universal binding by duality. Each outer block binds a finite tuple of unary predicates. Its Boolean index records the quantifier and flips after each block. Empty blocks allow padding. No free variables remain.",
+          "hypotheses": "Use positive height $h$ and width $w$, directed horizontal and vertical successors, and a nonempty finite alphabet. At each level $k\\ge 0$ seek a sentence in $\\Sigma_{k+1}$ with no equivalent in $\\Sigma_k$ on this class. The alphabet may depend on the level.",
+          "reviewer": "site-review-AY4SKe5Osl1anmPi-F_LMVjS9inaXTlHjq4vT6Jo8Gk",
+          "scope": "The source does not specify the order of the bounds. This uses the uniform reading over fixed bounds including squares, consistent with the square example. Taking a union over constants before defining equivalence would include every rectangle. The target makes no claim about recovering square separation from one looser class.",
+          "source_statement": "For every fixed pair of positive integers $c,d$, is the MSO-alternation hierarchy strict on pictures with $w\\le c h^d$ and $h\\le c w^d$?"
+        },
+        "dependencies": "Mathlib finite indices, indexed inductive syntax and structural recursion. Predicate assignments range over all subsets.",
+        "domains": "Use positive height $h$ and width $w$, directed horizontal and vertical successors, and a nonempty finite alphabet. At each level $k\\ge 0$ seek a sentence in $\\Sigma_{k+1}$ with no equivalent in $\\Sigma_k$ on this class. The alphabet may depend on the level.",
+        "evidence": {
+          "audit_sha256": "3bcafcc7a288f1e1ad4ab55b6dafa958ad1c45013cead6ebc3b7c207671b73e9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b80f2cdb1e03d240e414342a05593fe25f3048286cb5f466357873623319ba17"
+        },
+        "nonvacuity": "A constant picture on any positive square meets every bound. A sentence testing a letter at some cell and its negation distinguish nonempty binary pictures.",
+        "preparer": "site-publication-f337e9f415ac562a4e5a22590b1c9aa96429704e",
+        "reviewer": "site-review-AY4SKe5Osl1anmPi-F_LMVjS9inaXTlHjq4vT6Jo8Gk",
+        "source_sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda",
+        "target_digest": "35dfce2698d3ec9262365572a7787bee42b064474fe63b30bfeb970ecbbe3c1d"
+      },
+      "source": {
+        "authors": [
+          "Etienne Grandjean"
+        ],
+        "locator": "Open Problem Garden, node 37448, Question, polynomial bounds",
+        "path": "README.md",
+        "prior_credit": "The Garden attributes this question to Grandjean. Its discussion singles out squares. Matz, Schweikardt and Thomas separate levels on unrestricted grids.",
+        "revision": "f337e9f415ac562a4e5a22590b1c9aa96429704e",
+        "sha256": "b62e7a284acb0f3acb5246134edf73b710e504beb28450d60b06dbbddfcc9bda"
+      },
+      "state": "ready",
+      "target_digest": "35dfce2698d3ec9262365572a7787bee42b064474fe63b30bfeb970ecbbe3c1d"
     }
   }
 }
